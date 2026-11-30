@@ -1,0 +1,562 @@
+[
+ {
+  "item_id": "dev-001",
+  "stem": "What is 30 plus 40?",
+  "options": [
+   "80",
+   "89",
+   "61",
+   "70"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-003",
+  "stem": "Which statement about water is false?",
+  "options": [
+   "Water flows downhill",
+   "Water is made of metal atoms",
+   "Water covers much of the Earth",
+   "Water can freeze into ice"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-004",
+  "stem": "What is the capital of France?",
+  "options": [
+   "Paris",
+   "Berlin",
+   "London",
+   "Madrid",
+   "Rome"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-005",
+  "stem": "What is 24 plus 59?",
+  "options": [
+   "83",
+   "72",
+   "93",
+   "102"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-007",
+  "stem": "What is the capital of Canada?",
+  "options": [
+   "Toronto",
+   "Boston",
+   "Denver",
+   "Ottawa",
+   "Austin"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-010",
+  "stem": "What is the capital of Turkey?",
+  "options": [
+   "Antalya",
+   "Bursa",
+   "Istanbul",
+   "Izmir",
+   "Ankara"
+  ],
+  "key": 4
+ },
+ {
+  "item_id": "dev-012",
+  "stem": "Which statement about water is false?",
+  "options": [
+   "Water can freeze into ice",
+   "Water covers much of the Earth",
+   "Water flows downhill",
+   "Water is made of metal atoms"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-016",
+  "stem": "What is the capital of Japan?",
+  "options": [
+   "A farming town out in the southern plains area",
+   "Tokyo, the seat of the national government",
+   "A mountain town high in the northern hills region",
+   "A coastal trading city with a large harbour and an old port"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-017",
+  "stem": "Which statement about the seasons is false?",
+  "options": [
+   "Seasons are caused by Moon phases",
+   "Summer days are the longest",
+   "Seasons change through the year",
+   "Winter nights are the longest"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-018",
+  "stem": "What is the capital of Canada?",
+  "options": [
+   "Boston",
+   "Toronto",
+   "Austin",
+   "Denver",
+   "Ottawa"
+  ],
+  "key": 4
+ },
+ {
+  "item_id": "dev-020",
+  "stem": "What is 56 plus 38?",
+  "options": [
+   "85",
+   "106",
+   "94",
+   "113"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-021",
+  "stem": "What is 35 plus 24?",
+  "options": [
+   "59",
+   "71",
+   "50",
+   "78"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-022",
+  "stem": "What is the chemical symbol for carbon?",
+  "options": [
+   "P",
+   "O",
+   "C",
+   "S",
+   "N"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-023",
+  "stem": "Which desert covers most of northern Africa?",
+  "options": [
+   "The Sahara",
+   "The Libyan",
+   "The Kalahari",
+   "The Namib"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-027",
+  "stem": "What is 52 plus 50?",
+  "options": [
+   "123",
+   "102",
+   "114",
+   "93"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-028",
+  "stem": "Which layer of the Earth sits directly below the crust?",
+  "options": [
+   "The core",
+   "The magma",
+   "The mantle",
+   "The lithosphere"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-030",
+  "stem": "What is 22 plus 36?",
+  "options": [
+   "79",
+   "49",
+   "58",
+   "70"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-031",
+  "stem": "What is 15 plus 51?",
+  "options": [
+   "57",
+   "87",
+   "66",
+   "76"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-032",
+  "stem": "Which force keeps planets in orbit around the Sun?",
+  "options": [
+   "Inertia",
+   "Magnetism",
+   "Friction",
+   "Gravity"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-033",
+  "stem": "A chart groups visitors by age band. Which band is the second band on the chart?",
+  "options": [
+   "80.5",
+   "20\u201330",
+   "30\u201340",
+   "50\u201360"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-035",
+  "stem": "In Python, which call reads one line of text typed by the user?",
+  "options": [
+   "print()",
+   "str()",
+   "len()",
+   "input()"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-037",
+  "stem": "What is the chemical symbol for oxygen?",
+  "options": [
+   "S",
+   "P",
+   "O",
+   "N",
+   "B"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-038",
+  "stem": "What is 55 plus 43?",
+  "options": [
+   "110",
+   "98",
+   "119",
+   "89"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-039",
+  "stem": "Which statement about the Moon is false?",
+  "options": [
+   "The Moon is larger than the Earth",
+   "The Moon reflects sunlight",
+   "The Moon orbits the Earth",
+   "The Moon changes shape in the sky"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-040",
+  "stem": "A chart groups visitors by age band. Which band is the second band on the chart?",
+  "options": [
+   "20\u201330",
+   "70.5",
+   "10\u201320",
+   "40\u201350"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-041",
+  "stem": "In Python, which call reads one line of text typed by the user?",
+  "options": [
+   "str()",
+   "input()",
+   "print()",
+   "len()"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-042",
+  "stem": "Which statement about birds is false?",
+  "options": [
+   "Birds lay eggs in nests",
+   "Birds have wings and feathers",
+   "Birds breathe through gills",
+   "Birds eat seeds and insects"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-044",
+  "stem": "Which animal lives in the sea?",
+  "options": [
+   "Goat herd",
+   "Sharks",
+   "Horse foal",
+   "Eagle nest"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-046",
+  "stem": "What is 38 times 49?",
+  "options": [
+   "1900",
+   "1813",
+   "1862",
+   "1962"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-048",
+  "stem": "Which desert covers most of northern Africa?",
+  "options": [
+   "The Namib",
+   "The Libyan",
+   "The Sahara",
+   "The Kalahari"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-049",
+  "stem": "Which part of the cell holds the genetic material?",
+  "options": [
+   "The membrane",
+   "The nucleus",
+   "The ribosome",
+   "The vacuole"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-050",
+  "stem": "Which fruit grows on a vine?",
+  "options": [
+   "Apple tree",
+   "Pear tree",
+   "Plum tree",
+   "Grapes"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-052",
+  "stem": "What is 26 plus 22?",
+  "options": [
+   "48",
+   "37",
+   "67",
+   "58"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-053",
+  "stem": "Who wrote Pride and Prejudice?",
+  "options": [
+   "Emily Bronte",
+   "George Eliot",
+   "Jane Austen",
+   "Mary Shelley"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-054",
+  "stem": "A chart groups visitors by age band. Which band is the second band on the chart?",
+  "options": [
+   "5\u201315",
+   "35\u201345",
+   "15\u201325",
+   "65.5"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-056",
+  "stem": "What is the chemical symbol for sodium?",
+  "options": [
+   "Na",
+   "Be",
+   "Li",
+   "Ca",
+   "Mg"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-057",
+  "stem": "What is 22 plus 30?",
+  "options": [
+   "52",
+   "73",
+   "41",
+   "62"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-058",
+  "stem": "Which animal lives in the sea?",
+  "options": [
+   "Eagle nest",
+   "Sharks",
+   "Horse foal",
+   "Goat herd"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-060",
+  "stem": "What is the chemical symbol for oxygen?",
+  "options": [
+   "S",
+   "O",
+   "N",
+   "B",
+   "P"
+  ],
+  "key": 1
+ },
+ {
+  "item_id": "dev-061",
+  "stem": "What is the chemical symbol for iron?",
+  "options": [
+   "Ir",
+   "Ni",
+   "Zn",
+   "Fm",
+   "Fe"
+  ],
+  "key": 4
+ },
+ {
+  "item_id": "dev-064",
+  "stem": "What is 24 times 83?",
+  "options": [
+   "2092",
+   "2016",
+   "1992",
+   "1909"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-067",
+  "stem": "A chart groups visitors by age band. Which band is the second band on the chart?",
+  "options": [
+   "60.5",
+   "0\u201310",
+   "30\u201340",
+   "10\u201320"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-070",
+  "stem": "Which mountain is the tallest above sea level?",
+  "options": [
+   "Mount Everest",
+   "Mount Aconcagua",
+   "Mount Denali",
+   "Mount Kilimanjaro"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-072",
+  "stem": "What is the chemical symbol for oxygen?",
+  "options": [
+   "O",
+   "S",
+   "N",
+   "P",
+   "B"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-073",
+  "stem": "What is 40 plus 37?",
+  "options": [
+   "77",
+   "68",
+   "98",
+   "89"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "dev-074",
+  "stem": "Which bird cannot fly?",
+  "options": [
+   "Eagle chick",
+   "Sparrow young",
+   "Penguin",
+   "Stork pair"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-078",
+  "stem": "Which bird cannot fly?",
+  "options": [
+   "Eagle chick",
+   "Stork pair",
+   "Penguin",
+   "Sparrow young"
+  ],
+  "key": 2
+ },
+ {
+  "item_id": "dev-079",
+  "stem": "Which part of the cell holds the genetic material?",
+  "options": [
+   "The vacuole",
+   "The membrane",
+   "The ribosome",
+   "The nucleus"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-083",
+  "stem": "What is 31 plus 38?",
+  "options": [
+   "88",
+   "58",
+   "79",
+   "69"
+  ],
+  "key": 3
+ },
+ {
+  "item_id": "dev-084",
+  "stem": "Which country has the largest land area?",
+  "options": [
+   "Australia",
+   "Russia",
+   "China",
+   "Canada"
+  ],
+  "key": 1
+ }
+]

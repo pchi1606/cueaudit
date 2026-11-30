@@ -1,0 +1,25 @@
+we-01: no flags
+we-02: R1 (cue) The key option is the longest option at 40 characters, which is 1.64 times the mean length of the other options at 24.3 characters.
+we-03: R2 (structural) Options 1 and 3 are identical after normalisation: 'red'.
+we-04: R3 (structural) The ranges '10 to 30' and '20 to 40' overlap beyond a shared endpoint.
+we-05: R4 (structural) Option 4 is 'all of the above', an all or none of the above option.
+we-05: R6 (cue) Option 4 contains the absolute term 'all', and the key option contains none of the absolute terms.
+we-06: R5 (structural) The stem contains the word 'not'; the stem needs a reader check for negation emphasis.
+we-07: R6 (cue) Option 2 contains the absolute term 'always', and the key option contains none of the absolute terms.
+we-08: R7 (cue) The stem words 'cartographer' appear in the key option and in no other option.
+we-09: R8 (cue) The longest option is 33 characters and the shortest is 3 characters, a spread of 11.00 times.
+we-10: R9 (structural) The item mixes 3 numeric only options with 1 option containing letters.
+we-11: no flags
+we-12: no flags
+Counts: R1 1, R2 1, R3 1, R4 1, R5 1, R6 2, R7 1, R8 1, R9 1
+Stratum numeric_heavy: R9 1
+Stratum text: R1 1, R2 1, R3 1, R4 1, R5 1, R6 2, R7 1, R8 1
+Bank items: 12
+Mean options per item: 4.0
+Key position shares: 0.6666666666666666, 0.16666666666666666, 0.16666666666666666, 0.0
+Key position spread: 0.6666666666666666
+Unique longest items: 7
+Longest option key rate: 0.14285714285714285
+Longest option edge: -0.10714285714285715
+Duplicate option items: 1
+Duplicate option share: 0.08333333333333333

@@ -1,0 +1,134 @@
+[
+  {
+    "item_id": "we-01",
+    "stem": "What is the capital of France?",
+    "options": [
+      "Paris",
+      "London",
+      "Berlin",
+      "Madrid"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-02",
+    "stem": "Which city is the capital of France?",
+    "options": [
+      "Paris, the seat of the French government",
+      "A port city on the channel",
+      "A town in the green hills",
+      "A city near the border"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-03",
+    "stem": "Which of these is a primary colour?",
+    "options": [
+      "Red",
+      "Blue",
+      "Red",
+      "Green"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-04",
+    "stem": "Which band holds the value 25?",
+    "options": [
+      "10 to 30",
+      "20 to 40",
+      "50 to 60",
+      "70 to 80"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-05",
+    "stem": "Which of these is a metal?",
+    "options": [
+      "Iron plate",
+      "Wooden plank",
+      "Glass panel",
+      "All of the above"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-06",
+    "stem": "Which of the following is not a fruit?",
+    "options": [
+      "A carrot",
+      "An apple",
+      "A grape",
+      "A peach"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-07",
+    "stem": "Which statement about sound is correct?",
+    "options": [
+      "Sound travels through air as a wave",
+      "Sound always travels in a straight line",
+      "Sound moves through water",
+      "Sound fades with distance"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-08",
+    "stem": "A cartographer draws maps of coastlines. What does a cartographer produce?",
+    "options": [
+      "Maps drawn by a trained cartographer",
+      "Charts of ocean temperatures at depth",
+      "Lists of mountain heights in the alps",
+      "Tables of river lengths by region"
+    ],
+    "key": 0
+  },
+  {
+    "item_id": "we-09",
+    "stem": "Which animal lives in the sea?",
+    "options": [
+      "Cod",
+      "A very large whale shark specimen",
+      "A small coastal crab",
+      "A young harbour seal"
+    ],
+    "key": 2
+  },
+  {
+    "item_id": "we-10",
+    "stem": "Which of these values is the largest?",
+    "options": [
+      "42",
+      "17",
+      "99",
+      "six"
+    ],
+    "key": 2
+  },
+  {
+    "item_id": "we-11",
+    "stem": "Which value is twice ten?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "key": 1
+  },
+  {
+    "item_id": "we-12",
+    "stem": "Which bird cannot fly?",
+    "options": [
+      "A swift in flight",
+      "An ostrich",
+      "A sparrow of hedges",
+      "A grey heron"
+    ],
+    "key": 1
+  }
+]

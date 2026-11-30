@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cueaudit"
+version = "0.1.0"
+description = "Deterministic audit of multiple choice benchmark items for item writing flaws"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.13"
+authors = [
+    {name = "Prabhu Rangaraju"},
+]
+keywords = ["benchmark", "multiple choice", "item analysis", "evaluation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cueaudit = ["stopwords.txt"]

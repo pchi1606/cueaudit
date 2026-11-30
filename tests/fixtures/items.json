@@ -1,0 +1,23 @@
+[
+ {
+  "item_id": "ex-1",
+  "stem": "What is the capital of France?",
+  "options": [
+   "Paris",
+   "London",
+   "Berlin",
+   "Madrid"
+  ],
+  "key": 0
+ },
+ {
+  "item_id": "ex-2",
+  "stem": "What is 2 plus 2?",
+  "options": [
+   "3",
+   "4",
+   "5"
+  ],
+  "key": 1
+ }
+]

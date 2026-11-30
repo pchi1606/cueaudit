@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cueaudit: a deterministic audit of multiple choice benchmark items for item writing flaws"
+type: software
+authors:
+  - family-names: "Rangaraju"
+    given-names: "Prabhu"
+version: "0.1.0"
+date-released: "2026-11-27"
+license: "MIT"
+abstract: >-
+  cueaudit reads the stem, the options, and the key of each multiple
+  choice item and flags item writing flaws under nine deterministic
+  rules drawn from the published item writing flaw taxonomy, with
+  bank level cue statistics. It never runs a model and never judges
+  whether a key is correct.
+references:
+  - type: article
+    authors:
+      - family-names: "Haladyna"
+        given-names: "Thomas M."
+      - family-names: "Downing"
+        given-names: "Steven M."
+      - family-names: "Rodriguez"
+        given-names: "Michael C."
+    title: "A review of multiple-choice item-writing guidelines for classroom assessment"
+    journal: "Applied Measurement in Education"
+    volume: "15"
+    issue: "3"
+    year: 2002
+  - type: article
+    authors:
+      - family-names: "Tarrant"
+        given-names: "Michelle"
+      - family-names: "Knierim"
+        given-names: "Aimee"
+      - family-names: "Hayes"
+        given-names: "Sandra K."
+      - family-names: "Ware"
+        given-names: "James"
+    title: "The frequency of item writing flaws in multiple-choice questions used in high stakes nursing assessments"
+    journal: "Nurse Education in Practice"
+    volume: "6"
+    issue: "6"
+    year: 2006
+    doi: "10.1016/j.nepr.2006.07.002"
+  - type: article
+    authors:
+      - family-names: "Gundam"
+        given-names: "R."
+    title: "Item-writing flaws and answer-position bias in large language model-generated medical multiple-choice questions: a benchmark study of 15 models with an open corpus and a rule-based detector"
+    journal: "Journal of Educational Evaluation for Health Professions"
+    volume: "23"
+    year: 2026
+    doi: "10.3352/jeehp.2026.23.36"
