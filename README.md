@@ -96,16 +96,26 @@ responses collected and no model in the loop.
 
 ## Limits
 
-- The validated scope is items whose options are text. Items whose
-  options are mostly numeric or code are placed in the
-  numeric_heavy stratum and reported apart, and the flaw reading
-  for that stratum is the measured result for that stratum, not
-  the headline reading for text items.
+- The validated scope is items whose options are text. An item
+  sits in the numeric_heavy stratum when at least half of its
+  options match the numeric form alone: digits, with commas and
+  one decimal point allowed, and one leading minus sign. Options
+  written as code, as percentages, or as fractions do not match
+  that form, so items built from such options are placed in the
+  text stratum. Items in the numeric_heavy stratum are reported
+  apart, and the flaw reading for that stratum is the measured
+  result for that stratum, not the headline reading for text
+  items.
 - The statistics are cue measurements, not item quality
   judgments, and a flagged item can still be a good item.
 - Rule R5 flags a word, not a fault: a negative stem can be the
   right way to write an item, and the flag only asks a reader to
   check the negation emphasis.
+- The rules are written for English text. Where a rule reads
+  whole words, a word is a run of the ASCII letters and digits,
+  so a letter outside that set, such as an accented letter, ends
+  a word at that character, and the absolute term list and the
+  stopword list are English lists.
 - The package reads item text only. It says nothing about whether
   a key is right, whether an item is hard, or whether a bank is
   fair.

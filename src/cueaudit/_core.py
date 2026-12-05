@@ -32,11 +32,12 @@ class Item:
     """One multiple choice item.
 
     The key is the integer position of the correct option inside
-    the options tuple. An item carries 2 to 6 options; the bound
-    is enforced here at construction, so an item built directly
-    is held to it exactly as an item built by the loaders is, and
-    a construction outside the bound raises ValueError naming
-    the bound and the count given.
+    the options tuple. An item carries 2 to 6 options, and the
+    key must be an integer naming one of those options. Both
+    bounds are enforced here at construction, so an item built
+    directly is held to them exactly as an item built by the
+    loaders is, and a construction outside a bound raises
+    ValueError naming the bound and the value given.
     """
 
     item_id: str
@@ -57,6 +58,24 @@ class Item:
             raise ValueError(
                 f"an item carries 2 to 6 options; "
                 f"item '{self.item_id}' carries {len(self.options)}"
+            )
+        # Enforce the key bound on every construction path too:
+        # the rules read the option at the key position, so a key
+        # beyond the last option would otherwise fail inside a
+        # rule with an error that names nothing about the item,
+        # and a negative key would silently read an option from
+        # the end of the tuple.
+        if not isinstance(self.key, int) or isinstance(self.key, bool):
+            raise ValueError(
+                f"the key is the integer position of the correct "
+                f"option; item '{self.item_id}' carries key "
+                f"{self.key!r}"
+            )
+        if not 0 <= self.key < len(self.options):
+            raise ValueError(
+                f"the key names one of the options, counting "
+                f"from 0; item '{self.item_id}' carries key "
+                f"{self.key} over {len(self.options)} options"
             )
 
 
@@ -125,7 +144,7 @@ class BankStats:
 # Part two: normalisation and shared text measures.
 # ------------------------------------------------------------------
 
-_QUOTE_CHARS = "\"'‘’“”«»"
+_QUOTE_CHARS = "\"'‘’“”"
 
 # The numeric form shared by rules R3 and R9: digits, commas, one
 # decimal point, one leading minus sign, and nothing else.
@@ -151,7 +170,7 @@ def _load_stopwords():
         .joinpath("stopwords.txt")
         .read_text(encoding="utf-8")
     )
-    return frozenset(text.split("\n"))
+    return frozenset(text.split())
 
 
 _STOPWORDS = _load_stopwords()
@@ -160,11 +179,13 @@ _STOPWORDS = _load_stopwords()
 def normalise(text):
     """Return the normalised form of a piece of text.
 
-    The steps, in order: Unicode NFC, case folding, every run of
+    The steps, in order: Unicode NFC, case folding, a curly
+    apostrophe folded to a straight apostrophe, every run of
     whitespace collapsed to one space, leading and trailing
     whitespace stripped, and surrounding quotation marks removed.
     """
     folded = unicodedata.normalize("NFC", text).casefold()
+    folded = folded.replace("’", "'")
     collapsed = " ".join(folded.split())
     return collapsed.strip(_QUOTE_CHARS)
 
@@ -657,8 +678,10 @@ def load_items(path, format=None):
     The format is inferred from the file suffix when format is
     None. Each record carries an item id, a stem, 2 to 6 options,
     and the key as the integer position of the correct option. A
-    record that fails validation raises ValueError naming the
-    record position.
+    record that fails validation raises ValueError naming where
+    the record sits in its file: the record number in a JSON
+    list, the line number in a JSONL file (blank lines count
+    toward the line number), or the row number in a CSV file.
     """
     if format is None:
         name = str(path).lower()

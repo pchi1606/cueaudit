@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.1, 2026-12-04
+
+Maintenance release. No rule definition changed. The key bound is
+now enforced on items built directly in code, not only on items
+loaded from a file: an item whose key names no option in the item
+is refused when the item is built. Stopword loading now splits
+the stopword file on any whitespace run, so a file saved with
+different line endings loads to the same stopword set. Quotation
+and apostrophe handling now follows the pinned rule set exactly:
+the quotation marks removed during normalisation are the six
+pinned characters, and a curly apostrophe folds to a plain
+apostrophe before the stopword check, so a word written with
+either apostrophe form matches the same stopword entry. The
+README wording is corrected in two places: the stratum rule, and
+the limit that the package reads English text.
+
 ## 0.1.0, 2026-11-27
 
 First release. Nine deterministic rules for item writing flaws over
