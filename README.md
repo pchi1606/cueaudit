@@ -7,6 +7,11 @@ published item writing flaw taxonomy. It runs before any model is
 queried. It never runs a model, never calls a network, and never
 judges whether a key is correct.
 
+Try it in the browser first: a live demo is at
+https://huggingface.co/spaces/prabhuranga/cueaudit. Paste an
+item and see the flags the rules raise on it. Nothing you paste
+there is stored.
+
 ## What it takes in and what it returns
 
 An item is a record with an item id, a stem, an ordered set of 2 to
