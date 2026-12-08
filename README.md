@@ -226,3 +226,7 @@ medical items. Full citations sit in CITATION.cff.
 ## Licence
 
 MIT. See the licence expression in the package metadata.
+
+## Releasing
+
+Releases are published from GitHub with trusted publishing. Each release carries provenance attestations that link the published files back to the source and the build. The next version will be the first release published this way.
