@@ -3,8 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "cueaudit: a deterministic audit of multiple choice benchmark items for item writing flaws"
 type: software
 authors:
-  - family-names: "Rangaraju"
-    given-names: "Prabhu"
+  - family-names: "pchi1606"
 version: "0.1.1"
 date-released: "2026-12-04"
 license: "MIT"

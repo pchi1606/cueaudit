@@ -2,7 +2,7 @@ Metadata-Version: 2.4
 Name: cueaudit
 Version: 0.1.1
 Summary: Deterministic audit of multiple choice benchmark items for item writing flaws
-Author: Prabhu Rangaraju
+Author: pchi1606
 License-Expression: MIT
 Keywords: benchmark,multiple choice,item analysis,evaluation
 Classifier: Programming Language :: Python :: 3
