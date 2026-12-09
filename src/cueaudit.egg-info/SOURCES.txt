@@ -3,6 +3,7 @@ CITATION.cff
 MANIFEST.in
 README.md
 pyproject.toml
+setup.cfg
 src/cueaudit/__init__.py
 src/cueaudit/_core.py
 src/cueaudit/stopwords.txt

@@ -46,6 +46,7 @@ class Item:
     key: int
 
     def __post_init__(self):
+        """Enforce the option count and key bounds on every construction path."""
         # Store the options as a tuple whatever sequence the caller
         # passed, so the frozen record cannot be mutated later.
         object.__setattr__(self, "options", tuple(self.options))
@@ -607,6 +608,7 @@ def _validate_record(record, where):
 
 
 def _load_json(path):
+    """Load items from a JSON file holding a list of records."""
     with open(path, encoding="utf-8") as handle:
         data = json.load(handle)
     if not isinstance(data, list):
@@ -618,6 +620,7 @@ def _load_json(path):
 
 
 def _load_jsonl(path):
+    """Load items from a JSONL file, one record per line."""
     items = []
     with open(path, encoding="utf-8") as handle:
         for lineno, line in enumerate(handle, 1):
