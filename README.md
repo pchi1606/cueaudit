@@ -5,7 +5,7 @@ Audit multiple choice benchmark items for item writing flaws. It reads only the 
 ![cueaudit demo](https://raw.githubusercontent.com/pchi1606/cueaudit/main/docs/images/cueaudit-demo.png)
 
 - GitHub: https://github.com/pchi1606/cueaudit
-- Demo: https://huggingface.co/spaces/prabhuranga/cueaudit
+- Demo: https://cueaudit-demo.streamlit.app/
 - PyPI: https://pypi.org/project/cueaudit/
 
 ## What it does
@@ -89,7 +89,7 @@ Duplicate option share: 0.08333333333333333
 ## Links
 
 - GitHub: https://github.com/pchi1606/cueaudit
-- Demo: https://huggingface.co/spaces/prabhuranga/cueaudit
+- Demo: https://cueaudit-demo.streamlit.app/
 - PyPI: https://pypi.org/project/cueaudit/
 
 ## License
