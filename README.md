@@ -1,6 +1,6 @@
 # cueaudit
 
-Audit multiple choice benchmark items for item writing flaws. It reads only the stem, the options, and the key of each item, and flags flaws under nine mechanical rules drawn from the published item writing flaw taxonomy. It runs before any model is queried. It never runs a model, never calls a network, and never judges whether a key is correct.
+Audit multiple choice benchmark items for item writing flaws. It reads the item id, the stem, the options, and the key of each item. It flags flaws under nine mechanical rules drawn from two published item writing flaw lists. It runs before any model is queried. It never runs a model, never uses a network, and never judges whether a key is correct.
 
 ![cueaudit demo](https://raw.githubusercontent.com/pchi1606/cueaudit/main/docs/images/cueaudit-demo.png)
 
@@ -14,11 +14,11 @@ An item is a record with an item id, a stem, an ordered set of 2 to 6 options, a
 
 audit_items returns a report with one result per item. Each result carries the flags the rules raised on that item. A flag names its rule and its severity. Severity is cue when a flag shows a guessing advantage. It is structural when a flag shows a problem with how the item is built. Each flag also includes a short sentence that gives the measured values. The report also counts flags for each rule. It splits the counts into two groups. An item is in the numeric heavy group when at least half its options are only numbers. All other items are in the text group.
 
-bank_statistics returns the bank level cue statistics. It reports the mean option count, the share of keys at each option position, and the spread of those shares. It also reports the count of items with a unique longest option, how often the key is the longest option and how far that rate is above chance, and the count and share of items holding duplicate options.
+bank_statistics returns the bank level cue statistics. It reports the mean option count, the share of keys at each option position, and the spread of those shares. It also reports the count of items with a unique longest option. It reports how often the key is the longest option, and how far that rate is above chance. It also reports the count and share of items holding duplicate options.
 
 The rules are based on the flaw lists of Haladyna, Downing, and Rodriguez (2002) and of Tarrant, Knierim, Hayes, and Ware (2006). Full citations sit in CITATION.cff.
 
-Limits: the validated scope is items whose options are text. The statistics are cue measurements, not item quality judgments. A flagged item can still be a good item. Rule R5 flags a word, not a fault: a negative stem can be the right way to write an item. The rules are written for English text. The package reads item text only. It says nothing about whether an item is hard, or whether a bank is fair.
+Limits: the tested scope is items whose options are mostly text. The statistics are cue measurements, not item quality judgments. A flagged item can still be a good item. Rule R5 flags a word, not a fault: a negative stem can be the right way to write an item. The rules are written for English text. The package reads the item record only. It says nothing about whether an item is hard, or whether a bank is fair.
 
 ## Main features
 
@@ -94,8 +94,8 @@ Duplicate option share: 0.08333333333333333
 
 ## License
 
-MIT. See the license expression in the package metadata.
+MIT license. See the license field in the package metadata.
 
 ## Releasing
 
-Releases are published straight from GitHub using PyPI trusted publishing. Each release carries provenance attestations that link the published files back to the source and the build. The latest release was published this way.
+Releases are published straight from GitHub using PyPI trusted publishing. Releases from 0.1.3 onward carry provenance attestations that link the published files back to the source and the build.

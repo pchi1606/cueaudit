@@ -4,8 +4,8 @@ title: "cueaudit: a deterministic audit of multiple choice benchmark items for i
 type: software
 authors:
   - family-names: "pchi1606"
-version: "0.1.1"
-date-released: "2026-12-04"
+version: "0.1.4"
+date-released: "2026-12-10"
 license: "MIT"
 abstract: >-
   cueaudit reads the stem, the options, and the key of each multiple

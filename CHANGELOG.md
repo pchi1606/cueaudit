@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4, 2026-12-10
+
+Maintenance release. No rule definition changed. The README now
+points to the live demo and shows a screenshot from it, so the
+package page carries the current demo link. CITATION.cff now
+names version 0.1.4. README
+claims about scope, inputs, sources, and provenance were
+corrected.
+
 ## 0.1.1, 2026-12-04
 
 Maintenance release. No rule definition changed. The key bound is

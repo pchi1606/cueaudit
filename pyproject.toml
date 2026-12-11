@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cueaudit"
-version = "0.1.3"
+version = "0.1.4"
 description = "Deterministic audit of multiple choice benchmark items for item writing flaws"
 readme = "README.md"
 license = "MIT"
